@@ -1,0 +1,9 @@
+[project]
+name = "linecount"
+version = "0.1.0"
+description = "Count code, comment, and blank lines for selected extensions."
+requires-python = ">=3.10"
+authors = [{ name = "Noah Walker" }]
+
+[project.scripts]
+linecount = "linecount:main"
