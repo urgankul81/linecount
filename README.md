@@ -53,4 +53,10 @@ python linecount.py src/ --ext py --json
 }
 ```
 
+## Tests
+
+```sh
+python -m unittest discover -s tests -v
+```
+
 Needs Python 3.10 or newer. No third-party packages.
